@@ -70,7 +70,7 @@ Update social links and contact info in the footer.
 
 📫 Contact
 
-Email: saloni.salonithakur883@gmail.com
+Email: salonithakur883@gmail.com
 
 LinkedIn: www.linkedin.com/in/saloni-singh-900a10277
 
