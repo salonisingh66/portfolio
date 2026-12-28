@@ -1,4 +1,4 @@
-#🌐 Digvijay Singh's Portfolio
+#🌐 Saloni Singh's Portfolio
 
 Personal portfolio showcasing projects, skills, and professional experience. Built with HTML, CSS, JavaScript, fully responsive and SEO-friendly.
 
@@ -70,11 +70,11 @@ Update social links and contact info in the footer.
 
 📫 Contact
 
-Email: digvijay.digvijay1998@gmail.com
+Email: saloni.salonithakur883@gmail.com
 
-LinkedIn: linkedin.com/in/digvijay~singh
+LinkedIn: www.linkedin.com/in/saloni-singh-900a10277
 
-GitHub: github.com/singhdigvijay99
+GitHub: github.com/salonisingh66
 
 ⚡ Tips
 
