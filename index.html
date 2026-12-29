@@ -6,595 +6,816 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Saloni Singh | Web Developer & AI/ML Graduate</title>
-
-    <meta name="description" content="Saloni Singh is a Web Developer and AI/ML graduate passionate about building responsive, modern and user-friendly web applications.">
-
+    <meta name="description" content="Saloni Singh - Web Developer and AI & ML Graduate. Explore my web development projects, skills and experience.">
     <meta name="author" content="Saloni Singh">
 
-    <meta name="theme-color" content="#faf8f5">
+    <title>Saloni Singh | Web Developer & AI/ML Graduate</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+    <!-- Original Portfolio CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="header">
-        <nav class="navbar container">
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
 
-            <a href="#home" class="logo">Saloni<span>.</span></a>
+    <div id="particles-container"></div>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
 
-            <div class="nav-links" id="navLinks">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#contact">Contact</a>
+            <div class="nav-logo">
+                <span class="logo-text">Saloni</span>
+                <span class="logo-dot"></span>
             </div>
 
-            <a href="#contact" class="nav-btn">Let's Talk ↗</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
 
-        </nav>
-    </header>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
 
+        </div>
+    </nav>
 
-    <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
 
-        <!-- HERO SECTION -->
-        <section class="hero" id="home">
-
-            <div class="container hero-content">
+            <div class="hero-content">
 
                 <div class="hero-text">
 
-                    <p class="intro">HELLO, I'M SALONI SINGH</p>
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Open to Opportunities</span>
+                    </div>
 
-                    <h1>
-                        Building Digital
-                        <span>Experiences.</span>
+                    <h1 class="hero-title">
+                        <span class="title-line">Hi, I'm</span>
+                        <span class="title-line gradient-text">Saloni Singh</span>
                     </h1>
 
-                    <h2>Web Developer | AI & ML Graduate</h2>
+                    <p class="hero-subtitle">
+                        Web Developer & AI/ML Graduate
+                    </p>
 
                     <p class="hero-description">
-                        I enjoy creating modern, responsive and user-friendly
-                        websites. I love turning ideas into practical digital
-                        experiences through clean code and creative thinking.
+                        I'm a recent B.Tech graduate in Artificial Intelligence
+                        and Machine Learning with a strong interest in web
+                        development. I enjoy building responsive, user-friendly
+                        websites and practical applications using modern
+                        frontend and backend technologies. I'm continuously
+                        learning and looking for opportunities to grow as a
+                        developer.
                     </p>
 
                     <div class="hero-buttons">
-
-                        <a href="#projects" class="btn primary-btn">
-                            Explore My Work
+                        <a href="#portfolio" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
                         </a>
 
-                        <a href="resume.pdf" target="_blank" class="btn secondary-btn">
-                            View Resume ↗
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Get In Touch</span>
                         </a>
-
                     </div>
 
-                    <div class="social-links">
-
-                        <a href="https://github.com/salonisingh66" target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
+                    <div class="hero-social">
+                        <a href="https://www.linkedin.com/in/saloni-singh-900a10277"
+                           target="_blank" rel="noopener noreferrer"
+                           class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
                         </a>
 
-                        <a href="https://www.linkedin.com/in/saloni-singh-900a10277" target="_blank" rel="noopener noreferrer">
-                            LinkedIn ↗
+                        <a href="https://github.com/salonisingh66"
+                           target="_blank" rel="noopener noreferrer"
+                           class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
                         </a>
 
+                        <a href="mailto:salonithakur883@gmail.com"
+                           class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
                     </div>
 
                 </div>
 
+                <div class="hero-visual">
+                    <div class="floating-card card-3d">
+                        <div class="card-glow"></div>
 
-                <div class="hero-image-wrapper">
+                        <img
+                            src="images/salonisingh.jpg"
+                            alt="Saloni Singh - Web Developer"
+                            class="profile-image"
+                        >
 
-                    <div class="image-decoration"></div>
+                        <div class="card-stats">
 
-                    <img
-                        src="images/salonisingh.jpg"
-                        alt="Saloni Singh - Web Developer"
-                        class="profile-image"
-                    >
+                            <div class="stat-item">
+                                <span class="stat-number">2026</span>
+                                <span class="stat-label">Graduate</span>
+                            </div>
 
-                    <div class="image-caption">
-                        <span class="online-dot"></span>
-                        Open to Opportunities
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Web Projects</span>
+                            </div>
+
+                            <div class="stat-item">
+                                <span class="stat-number">AI/ML</span>
+                                <span class="stat-label">Background</span>
+                            </div>
+
+                        </div>
                     </div>
-
                 </div>
 
             </div>
 
-        </section>
-
-
-        <!-- ABOUT SECTION -->
-        <section class="section" id="about">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <p class="section-label">GET TO KNOW ME</p>
-
-                    <h2>About <span>Me</span></h2>
-
-                    <p class="heading-description">
-                        A little introduction about my journey and interests.
-                    </p>
-
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
                 </div>
-
-
-                <div class="about-card">
-
-                    <div class="about-text">
-
-                        <h3>Turning Ideas Into Digital Experiences</h3>
-
-                        <p>
-                            I am a B.Tech graduate in Artificial Intelligence
-                            and Machine Learning from the College of Engineering
-                            Roorkee.
-                        </p>
-
-                        <p>
-                            My primary interest is web development. I have
-                            hands-on experience working with frontend
-                            technologies and full-stack web development
-                            projects.
-                        </p>
-
-                        <p>
-                            I enjoy designing responsive interfaces, developing
-                            interactive applications and exploring technologies
-                            that help solve real-world problems.
-                        </p>
-
-                        <p>
-                            I am looking forward to starting my professional
-                            journey, contributing to meaningful projects and
-                            continuously improving my technical skills.
-                        </p>
-
-                    </div>
-
-
-                    <div class="about-details">
-
-                        <div class="detail-item">
-                            <span>Full Name</span>
-                            <strong>Saloni Singh</strong>
-                        </div>
-
-                        <div class="detail-item">
-                            <span>Degree</span>
-                            <strong>B.Tech – AI & ML</strong>
-                        </div>
-
-                        <div class="detail-item">
-                            <span>College</span>
-                            <strong>College of Engineering Roorkee</strong>
-                        </div>
-
-                        <div class="detail-item">
-                            <span>Location</span>
-                            <strong>Roorkee, Uttarakhand, India</strong>
-                        </div>
-
-                        <div class="detail-item">
-                            <span>Career Interest</span>
-                            <strong>Web & Full Stack Development</strong>
-                        </div>
-
-                    </div>
-
-                </div>
-
             </div>
 
-        </section>
+        </div>
+    </section>
 
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
 
-        <!-- SKILLS SECTION -->
-        <section class="section skills-section" id="skills">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Turning Ideas Into Reality</h2>
+            </div>
 
-            <div class="container">
+            <div class="about-content">
+                <div class="about-grid">
 
-                <div class="section-heading">
-
-                    <p class="section-label">MY TECHNICAL EXPERTISE</p>
-
-                    <h2>Skills & <span>Technologies</span></h2>
-
-                    <p class="heading-description">
-                        Technologies and tools I use to build web applications.
-                    </p>
-
-                </div>
-
-
-                <div class="skills-grid">
-
-                    <div class="skill-card">
-                        <div class="skill-icon">01</div>
-                        <h3>Frontend Development</h3>
-                        <p>HTML5, CSS3, JavaScript ES6+, React.js, Bootstrap and Tailwind CSS.</p>
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>
+                            Building clean, functional and user-friendly
+                            websites using modern web technologies.
+                        </p>
                     </div>
 
-                    <div class="skill-card">
-                        <div class="skill-icon">02</div>
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Responsive Design</h3>
+                        <p>
+                            Creating responsive layouts that work smoothly
+                            across mobile, tablet and desktop devices.
+                        </p>
+                    </div>
+
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
                         <h3>Backend Development</h3>
-                        <p>Node.js, Express.js and REST API development.</p>
+                        <p>
+                            Learning and building backend functionality
+                            using Node.js, Express and databases.
+                        </p>
                     </div>
 
-                    <div class="skill-card">
-                        <div class="skill-icon">03</div>
-                        <h3>Database Management</h3>
-                        <p>MySQL, SQL and basic MongoDB.</p>
-                    </div>
-
-                    <div class="skill-card">
-                        <div class="skill-icon">04</div>
-                        <h3>Programming Languages</h3>
-                        <p>JavaScript, Python and Java.</p>
-                    </div>
-
-                    <div class="skill-card">
-                        <div class="skill-icon">05</div>
-                        <h3>Development Tools</h3>
-                        <p>Git, GitHub, VS Code and Postman.</p>
-                    </div>
-
-                    <div class="skill-card">
-                        <div class="skill-icon">06</div>
-                        <h3>Core Concepts</h3>
-                        <p>DBMS, responsive web design, API integration and web development.</p>
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI & Machine Learning</h3>
+                        <p>
+                            Applying my academic AI and ML knowledge
+                            to practical projects and problem-solving.
+                        </p>
                     </div>
 
                 </div>
-
             </div>
 
-        </section>
+        </div>
+    </section>
 
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
 
-        <!-- EXPERIENCE SECTION -->
-        <section class="section" id="experience">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <p class="section-label">MY PROFESSIONAL JOURNEY</p>
-
-                    <h2>Training & <span>Experience</span></h2>
-
-                </div>
-
-
-                <div class="experience-card">
-
-                    <div class="experience-top">
-
-                        <div>
-                            <h3>Web Development Training</h3>
-                            <p class="experience-type">
-                                Frontend & Full Stack Development
-                            </p>
-                        </div>
-
-                        <span class="experience-tag">
-                            Practical Experience
-                        </span>
-
-                    </div>
-
-
-                    <ul>
-
-                        <li>
-                            Worked on responsive Window Blinds and Zebra Blinds
-                            websites using React.js.
-                        </li>
-
-                        <li>
-                            Contributed to frontend and backend development
-                            tasks for the XECO Energy website.
-                        </li>
-
-                        <li>
-                            Worked on an admin panel and SMTP email integration.
-                        </li>
-
-                        <li>
-                            Practiced building user interfaces and integrating
-                            application features.
-                        </li>
-
-                    </ul>
-
-                </div>
-
+            <div class="section-header">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Experience & Education</h2>
             </div>
 
-        </section>
+            <div class="timeline">
 
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
 
-        <!-- PROJECTS SECTION -->
-        <section class="section projects-section" id="projects">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026</span>
 
-            <div class="container">
+                        <h3>Web Development Projects</h3>
+                        <h4>Development Training & Practical Work</h4>
 
-                <div class="section-heading">
-
-                    <p class="section-label">MY RECENT WORK</p>
-
-                    <h2>Featured <span>Projects</span></h2>
-
-                    <p class="heading-description">
-                        A collection of my development and technical projects.
-                    </p>
-
-                </div>
-
-
-                <div class="projects-grid">
-
-                    <article class="project-card">
-                        <span class="project-number">01</span>
-                        <h3>Window Blinds Website</h3>
                         <p>
-                            A responsive product-focused website developed
-                            using React with modern layouts and user-friendly
-                            navigation.
+                            Worked on practical website development tasks
+                            involving responsive frontend interfaces and
+                            backend functionality. Contributed to Window
+                            Blinds and Zebra Blinds websites using React,
+                            and worked on XECO Energy's frontend, backend,
+                            admin panel and SMTP email integration.
                         </p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>JavaScript</span>
+
+                        <div class="timeline-tags">
+                            <span>HTML</span>
                             <span>CSS</span>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card">
-                        <span class="project-number">02</span>
-                        <h3>Zebra Blinds Website</h3>
-                        <p>
-                            A modern responsive website showcasing window
-                            blinds products with interactive frontend features.
-                        </p>
-                        <div class="project-tags">
-                            <span>React</span>
                             <span>JavaScript</span>
-                            <span>CSS</span>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card">
-                        <span class="project-number">03</span>
-                        <h3>XECO Energy</h3>
-                        <p>
-                            Contributed to a full-stack website involving
-                            frontend, backend, an admin panel and SMTP email setup.
-                        </p>
-                        <div class="project-tags">
                             <span>React</span>
                             <span>Node.js</span>
                             <span>Express</span>
+                            <span>SQL</span>
                         </div>
-                    </article>
+                    </div>
+                </div>
 
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
 
-                    <article class="project-card">
-                        <span class="project-number">04</span>
-                        <h3>DeepShield AI</h3>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Aug 2022 - Jun 2026</span>
+
+                        <h3>B.Tech - Artificial Intelligence & Machine Learning</h3>
+                        <h4>College of Engineering Roorkee | Uttarakhand</h4>
+
                         <p>
-                            A deepfake detection project using deep learning
-                            techniques and the EfficientNet-B0 model.
+                            Completed undergraduate studies in Artificial
+                            Intelligence and Machine Learning, developing
+                            foundations in programming, machine learning,
+                            databases and software development.
                         </p>
-                        <div class="project-tags">
+
+                        <div class="timeline-tags">
+                            <span>Artificial Intelligence</span>
+                            <span>Machine Learning</span>
                             <span>Python</span>
-                            <span>Deep Learning</span>
-                            <span>EfficientNet</span>
+                            <span>Programming</span>
+                            <span>DBMS</span>
                         </div>
-                    </article>
+                    </div>
+                </div>
 
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
 
-                    <article class="project-card">
-                        <span class="project-number">05</span>
-                        <h3>Currency Converter</h3>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Apr 2021 - Apr 2022</span>
+
+                        <h3>Class XII - CBSE</h3>
+                        <h4>O.P.G.M. Senior Secondary School | Chandaushi</h4>
+
                         <p>
-                            An interactive currency conversion application
-                            using JavaScript and Fetch API.
+                            Completed senior secondary education under
+                            the Central Board of Secondary Education.
                         </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </article>
 
+                    </div>
+                </div>
 
-                    <article class="project-card">
-                        <span class="project-number">06</span>
-                        <h3>Airbnb Clone</h3>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+                        <span class="timeline-date">Apr 2019 - Apr 2020</span>
+
+                        <h3>Class X - CBSE</h3>
+                        <h4>O.P.G.M. Senior Secondary School | Chandaushi</h4>
+
                         <p>
-                            An accommodation listing application built to
-                            practice backend development and database integration.
+                            Completed secondary education under CBSE.
                         </p>
-                        <div class="project-tags">
-                            <span>EJS</span>
-                            <span>Tailwind CSS</span>
-                            <span>MySQL</span>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card">
-                        <span class="project-number">07</span>
-                        <h3>Tic-Tac-Toe</h3>
-                        <p>
-                            An interactive browser-based game featuring
-                            turn-based gameplay and winning logic.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card">
-                        <span class="project-number">08</span>
-                        <h3>Stone Paper Scissors</h3>
-                        <p>
-                            A simple browser game featuring interactive
-                            choices and automatic result calculation.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </article>
-
+                    </div>
                 </div>
 
             </div>
+        </div>
+    </section>
 
-        </section>
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
 
+            <div class="section-header">
+                <span class="section-tag">Technical Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
 
-        <!-- EDUCATION SECTION -->
-        <section class="section" id="education">
+            <div class="skills-grid">
 
-            <div class="container">
+                <div class="skill-category" data-aos="fade-up">
+                    <h3 class="category-title">
+                        <i class="fas fa-laptop-code"></i>
+                        Frontend Development
+                    </h3>
 
-                <div class="section-heading">
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5</span>
+                            </div>
+                        </div>
 
-                    <p class="section-label">ACADEMIC BACKGROUND</p>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS3</span>
+                            </div>
+                        </div>
 
-                    <h2>My <span>Education</span></h2>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript ES6+</span>
+                            </div>
+                        </div>
 
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React.js</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bootstrap & Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
+                <div class="skill-category" data-aos="fade-up">
+                    <h3 class="category-title">
+                        <i class="fas fa-server"></i>
+                        Backend & Database
+                    </h3>
 
-                <div class="education-grid">
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js</span>
+                            </div>
+                        </div>
 
-                    <div class="education-card">
-                        <span class="education-year">2022 – 2026</span>
-                        <h3>Bachelor of Technology</h3>
-                        <p>Artificial Intelligence & Machine Learning</p>
-                        <strong>College of Engineering Roorkee</strong>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Express.js</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">REST APIs</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL / MySQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MongoDB Basics</span>
+                            </div>
+                        </div>
                     </div>
+                </div>
 
-                    <div class="education-card">
-                        <span class="education-year">2021 – 2022</span>
-                        <h3>Class XII – CBSE</h3>
-                        <p>Senior Secondary Education</p>
-                        <strong>O.P.G.M. Senior Secondary School</strong>
+                <div class="skill-category" data-aos="fade-up">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Programming & Tools
+                    </h3>
+
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java Basics</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">VS Code</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Postman</span>
+                            </div>
+                        </div>
                     </div>
-
-                    <div class="education-card">
-                        <span class="education-year">2019 – 2020</span>
-                        <h3>Class X – CBSE</h3>
-                        <p>Secondary Education</p>
-                        <strong>O.P.G.M. Senior Secondary School</strong>
-                    </div>
-
                 </div>
 
             </div>
+        </div>
+    </section>
 
-        </section>
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
 
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
 
-        <!-- CONTACT SECTION -->
-        <section class="section contact-section" id="contact">
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="website">Web Development</button>
+                <button class="filter-btn" data-filter="custom">Full Stack</button>
+                <button class="filter-btn" data-filter="python">AI & Other Projects</button>
+            </div>
 
-            <div class="container">
+            <div class="portfolio-grid">
 
-                <div class="section-heading">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-category="website custom" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                        </div>
 
-                    <p class="section-label">LET'S CONNECT</p>
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                            </div>
 
-                    <h2>Get In <span>Touch</span></h2>
+                            <h3>XECO Energy</h3>
+                            <p>
+                                Worked on an energy website with frontend and
+                                backend functionality, admin panel features,
+                                enquiry management and SMTP email integration.
+                            </p>
+                        </div>
+                    </div>
+                </div>
 
-                    <p class="heading-description">
-                        I am open to learning opportunities and web development roles.
-                        Feel free to connect with me.
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-category="website" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-window-maximize"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>React</span>
+                                <span>CSS</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <h3>Window Blinds Website</h3>
+                            <p>
+                                Developed responsive frontend pages for a
+                                window blinds website with product-focused
+                                layouts and user-friendly navigation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-category="website" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-sliders-h"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>React</span>
+                                <span>JavaScript</span>
+                                <span>CSS</span>
+                            </div>
+
+                            <h3>Zebra Blinds Website</h3>
+                            <p>
+                                Worked on responsive website interfaces
+                                and product presentation for a zebra
+                                blinds website.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-item" data-category="python custom" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>Python</span>
+                                <span>EfficientNet-B0</span>
+                                <span>Deep Learning</span>
+                            </div>
+
+                            <h3>DeepShield AI</h3>
+                            <p>
+                                Deepfake detection project using an
+                                EfficientNet-B0 based deep learning
+                                approach to identify manipulated media.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-item" data-category="website custom" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-home"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>EJS</span>
+                                <span>Tailwind CSS</span>
+                                <span>MySQL</span>
+                            </div>
+
+                            <h3>Airbnb Clone</h3>
+                            <p>
+                                A rental listing website project built
+                                with EJS, Tailwind CSS and MySQL,
+                                featuring property listing functionality.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-item" data-category="website" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Fetch API</span>
+                            </div>
+
+                            <h3>Currency Converter</h3>
+                            <p>
+                                A currency conversion application
+                                that fetches exchange-rate data
+                                through an external API.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="portfolio-item" data-category="website" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <h3>Tic-Tac-Toe</h3>
+                            <p>
+                                An interactive browser game built
+                                using JavaScript with game logic
+                                and responsive interface.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="portfolio-item" data-category="website" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-hand-rock"></i>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content">
+                            <div class="portfolio-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <h3>Stone Paper Scissors</h3>
+                            <p>
+                                A browser-based game featuring
+                                interactive player choices,
+                                computer responses and score logic.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+
+            <div class="contact-content">
+
+                <div class="contact-info">
+
+                    <div class="contact-card" data-aos="fade-up">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Roorkee, Uttarakhand, India</p>
+                    </div>
+
+                    <div class="contact-card" data-aos="fade-up">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>
+                            <a href="tel:+917017134253">
+                                +91 70171 34253
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="contact-card" data-aos="fade-up">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>
+                            <a href="mailto:salonithakur883@gmail.com">
+                                salonithakur883@gmail.com
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="contact-cta" data-aos="fade-up">
+
+                    <h3>Have an Opportunity?</h3>
+
+                    <p>
+                        I'm open to entry-level web development opportunities,
+                        collaborations and projects where I can contribute,
+                        learn and grow as a developer.
                     </p>
 
-                </div>
+                    <div class="cta-buttons">
 
+                        <a href="mailto:salonithakur883@gmail.com"
+                           class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </a>
 
-                <div class="contact-card">
+                        <a href="resume.pdf"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-outline">
+                            <span>View Resume</span>
+                        </a>
 
-                    <a href="mailto:salonithakur883@gmail.com">
-                        <span>Email</span>
-                        <strong>salonithakur883@gmail.com</strong>
-                    </a>
-
-                    <a href="tel:+917017134253">
-                        <span>Phone</span>
-                        <strong>+91 70171 34253</strong>
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/saloni-singh-900a10277" target="_blank" rel="noopener noreferrer">
-                        <span>LinkedIn</span>
-                        <strong>Connect with me ↗</strong>
-                    </a>
-
-                    <a href="https://github.com/salonisingh66" target="_blank" rel="noopener noreferrer">
-                        <span>GitHub</span>
-                        <strong>Visit my GitHub ↗</strong>
-                    </a>
-
+                    </div>
                 </div>
 
             </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="container footer-content">
-
-            <a href="#home" class="logo">Saloni<span>.</span></a>
-
-            <p>Designed & Built by Saloni Singh</p>
-
-            <p>© <span id="currentYear">2026</span> All Rights Reserved.</p>
-
         </div>
+    </section>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-logo">
+                    <span class="logo-text">Saloni Singh</span>
+                </div>
+
+                <div class="footer-social">
+
+                    <a href="https://www.linkedin.com/in/saloni-singh-900a10277"
+                       target="_blank" rel="noopener noreferrer"
+                       class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://github.com/salonisingh66"
+                       target="_blank" rel="noopener noreferrer"
+                       class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="mailto:salonithakur883@gmail.com"
+                       class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+
+                </div>
+
+                <p class="footer-text">
+                    © <span id="currentYear">2026</span> Saloni Singh.
+                    All rights reserved.
+                </p>
+
+            </div>
+        </div>
     </footer>
 
-
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="js/script.js"></script>
 
 </body>
